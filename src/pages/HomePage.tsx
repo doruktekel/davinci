@@ -1,4 +1,3 @@
-// export default HomePage;
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import type { Variants } from "framer-motion";
@@ -22,16 +21,7 @@ type HoveredSection = "posts" | "users" | null;
 const HomePage: React.FC = () => {
   const [hoveredSection, setHoveredSection] = useState<HoveredSection>(null);
 
-  const containerVariants: Variants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        duration: 0.8,
-        staggerChildren: 0.2,
-      },
-    },
-  };
+  // Removed unused containerVariants variable
 
   const sectionVariants: Variants = {
     hidden: {

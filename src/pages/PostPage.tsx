@@ -5,12 +5,11 @@ import {
   useCreatePost,
   useUpdatePost,
   useDeletePost,
-  usePostsByUser,
+  // Removed unused usePostsByUser import
 } from "../hooks/usePostQueries";
 import { useUsers } from "../hooks/useUserQueries";
 import { PostCard } from "../components/posts/PostCard";
 import { PostForm } from "../components/posts/PostForm";
-
 import { LoadingSpinner } from "../components/LoadingSpinner";
 import { ErrorMessage } from "../components/ErrorMessage";
 import type { Post } from "../types/postTypes";
